@@ -76,6 +76,7 @@
       background: #1c1c1c;
       color: white;
       font-size: 16px;
+      font-weight: 600;
       cursor: pointer;
     }
 
@@ -92,10 +93,12 @@
       z-index: 100;
       transition: left 0.5s ease;
       scrollbar-width: none;
+      visibility: hidden;
     }
 
     .transition-container.active {
       left: 0;
+      visibility: visible;
     }
 
     .transition-image {
@@ -147,6 +150,7 @@
     .transition-container {
       padding-top: calc(env(safe-area-inset-top) + 36px);
     }
+
   </style>
 </head>
 
@@ -156,7 +160,7 @@
     DEMO — NOT AN OFFICIAL CREDENTIAL
   </div>
 
-  <!-- Navigation -->
+  <!-- Navigation buttons -->
 
   <div class="number-nav">
 
@@ -170,11 +174,11 @@
 
   </div>
 
-  <!-- Main content -->
+  <!-- Main page -->
 
   <div class="app-content" id="content">
 
-    <!-- First section -->
+    <!-- First image -->
 
     <div
       class="section"
@@ -190,12 +194,12 @@
 
     </div>
 
-    <!-- Second section -->
+    <!-- Second image: UPDATED -->
 
     <div
       class="section"
       id="s2"
-      data-overlay="./demo-overlay-2.png"
+      data-overlay="https://i.ibb.co/F4qjZ86S/Ryan-Silver-2.png"
       onclick="showOverlay('s2')">
 
       <img
@@ -208,7 +212,7 @@
 
   </div>
 
-  <!-- Full-screen image overlay -->
+  <!-- Image overlay -->
 
   <div
     class="transition-container"
@@ -224,7 +228,7 @@
 
   </div>
 
-  <!-- Close overlay -->
+  <!-- Close button -->
 
   <button
     class="close-button"
